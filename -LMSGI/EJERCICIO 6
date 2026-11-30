@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartelera de Películas</title>
+</head>
+
+<body>
+
+    <h1>CARTELERA</h1>
+
+    <a href="#pelicula1">
+        <img src="sustituto.jpg" alt="El sustituto"
+             width="100" height="130">
+    </a>
+
+    <a href="#pelicula2">
+        <img src="malditos.jpg" alt="Malditos bastardos"
+             width="100" height="130">
+    </a>
+
+    <a href="#pelicula3">
+        <img src="aterriza3.jpg" alt="Aterriza como puedas 3"
+             width="100" height="130">
+    </a>
+
+    <hr>
+
+    <section id="pelicula1">
+
+        <h2>El sustituto</h2>
+
+        <img src="sustituto.jpg"
+             alt="Cartel de El sustituto"
+             width="300">
+
+        <p><strong>Director:</strong> Clint Eastwood</p>
+
+        <p><strong>Género:</strong> Drama</p>
+
+        <p><strong>Reparto:</strong> Angelina Jolie y John Malkovich.</p>
+
+        <p>
+            <strong>Sinopsis:</strong>
+            La historia se centra en una mujer cuyo hijo desaparece
+            en Los Ángeles en 1920.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <section id="pelicula2">
+
+        <h2>Malditos bastardos</h2>
+
+        <img src="malditos.jpg"
+             alt="Cartel de Malditos bastardos"
+             width="300">
+
+        <p><strong>Director:</strong> Quentin Tarantino</p>
+
+        <p><strong>Género:</strong> Bélico</p>
+
+        <p><strong>Reparto:</strong> Brad Pitt y Christoph Waltz.</p>
+
+        <p>
+            <strong>Sinopsis:</strong>
+            Durante la Segunda Guerra Mundial, un grupo de soldados
+            prepara una misión contra los nazis.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <section id="pelicula3">
+
+        <h2>Aterriza como puedas 3</h2>
+
+        <img src="aterriza3.jpg"
+             alt="Cartel de Aterriza como puedas 3"
+             width="300">
+
+        <p><strong>Género:</strong> Comedia</p>
+
+        <p><strong>Sinopsis:</strong>
+            Una película de humor y situaciones disparatadas.
+        </p>
+
+    </section>
+
+</body>
+</html>
